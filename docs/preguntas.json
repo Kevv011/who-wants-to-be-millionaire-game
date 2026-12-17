@@ -2,8 +2,7 @@
   "juego": "¿Quién quiere ser experto en inversiones?",
   "organizacion": "Dirección de Inversiones | MINEC",
   "version": "2026-12-17",
-  "respuestasValidadas": false,
-  "nota": "Respuestas correctas provisionales: se marcó la opción A en todas las preguntas hasta validar.",
+  "respuestasValidadas": true,
   "rondas": [
     {
       "ronda": 1,
@@ -82,7 +81,7 @@
               "texto": "Trasladar el expediente a Administración de Regímenes Especiales para que autorice el permiso."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R1-P04",
@@ -107,7 +106,7 @@
               "texto": "La autorización sustituye los permisos sectoriales, ambientales y municipales."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "C"
         },
         {
           "id": "R1-P05",
@@ -132,7 +131,7 @@
               "texto": "Fiscalización aduanera, liquidación de impuestos y cobro de tributos."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R1-P06",
@@ -157,7 +156,7 @@
               "texto": "Coordinar el análisis inicial de solicitudes para convertir solicitantes en beneficiarios."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R1-P07",
@@ -182,7 +181,7 @@
               "texto": "Departamento de Incisos Arancelarios."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R1-P08",
@@ -232,7 +231,7 @@
               "texto": "233."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "C"
         },
         {
           "id": "R1-P10",
@@ -257,7 +256,7 @@
               "texto": "9."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "D"
         }
       ]
     },
@@ -313,7 +312,7 @@
               "texto": "Exclusivamente la etapa de liquidación o cierre."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R2-P03",
@@ -338,7 +337,7 @@
               "texto": "Departamento de Monitoreo."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "C"
         },
         {
           "id": "R2-P04",
@@ -413,7 +412,7 @@
               "texto": "Registro de capital extranjero, sucursales y contratos de estabilidad jurídica."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R2-P07",
@@ -463,7 +462,7 @@
               "texto": "172."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R2-P09",
@@ -488,7 +487,7 @@
               "texto": "112."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "D"
         },
         {
           "id": "R2-P10",
@@ -513,7 +512,7 @@
               "texto": "La DGA determina el cumplimiento de todas las obligaciones legales, incluidas las laborales y mercantiles."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         }
       ]
     },
@@ -594,7 +593,7 @@
               "texto": "Monitoreo, porque toda ampliación es una inspección de cumplimiento."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R3-P04",
@@ -619,7 +618,7 @@
               "texto": "Transferir a la DI la competencia estadística de todas las instituciones públicas."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R3-P05",
@@ -719,7 +718,7 @@
               "texto": "La empresa decide unilateralmente qué bienes están exentos si aparecen en su plan de inversión."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R3-P09",
@@ -744,7 +743,7 @@
               "texto": "Cualquier bien relacionado con la industria textil, incluyendo productos terminados destinados a la comercialización, siempre que la empresa se dedique a fabricar camiseta."
             }
           ],
-          "respuestaCorrecta": "A"
+          "respuestaCorrecta": "B"
         },
         {
           "id": "R3-P10",
