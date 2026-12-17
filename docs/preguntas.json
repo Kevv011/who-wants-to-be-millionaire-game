@@ -1,0 +1,777 @@
+{
+  "juego": "¿Quién quiere ser experto en inversiones?",
+  "organizacion": "Dirección de Inversiones | MINEC",
+  "version": "2026-12-17",
+  "respuestasValidadas": false,
+  "nota": "Respuestas correctas provisionales: se marcó la opción A en todas las preguntas hasta validar.",
+  "rondas": [
+    {
+      "ronda": 1,
+      "concursante": 1,
+      "preguntas": [
+        {
+          "id": "R1-P01",
+          "numero": 1,
+          "dificultad": "facil",
+          "pregunta": "¿Cuál es el alcance central de la Dirección de Inversiones según su compromiso institucional?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Facilitar establecimiento, expansión y consolidación de inversiones que generen empleo, productividad e innovación."
+            },
+            {
+              "id": "B",
+              "texto": "Autorizar toda actividad económica y supervisar integralmente a las empresas del país."
+            },
+            {
+              "id": "C",
+              "texto": "Promover exclusivamente inversiones extranjeras nuevas mediante incentivos tributarios."
+            },
+            {
+              "id": "D",
+              "texto": "Administrar permisos mercantiles, fiscales y municipales de todas las empresas."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P02",
+          "numero": 2,
+          "dificultad": "facil",
+          "pregunta": "¿Cuáles son las tres áreas que conforman la Dirección de Inversiones?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Facilitación de Inversiones, Administración de Regímenes Especiales y Clima de Negocios."
+            },
+            {
+              "id": "B",
+              "texto": "Promoción de Inversiones, Fiscalización de Empresas y Administración Aduanera."
+            },
+            {
+              "id": "C",
+              "texto": "Facilitación de Exportaciones, Incentivos Tributarios y Formalización Empresarial."
+            },
+            {
+              "id": "D",
+              "texto": "Clima de Negocios, Servicios Internacionales y Desarrollo de Zonas Francas."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P03",
+          "numero": 3,
+          "dificultad": "intermedia",
+          "pregunta": "Una empresa ya instalada enfrenta demoras en permisos operativos cuya emisión corresponde a otra institución. ¿Qué actuación describe mejor el papel de Facilitación de Inversiones?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Emitir directamente el permiso para evitar demoras."
+            },
+            {
+              "id": "B",
+              "texto": "Orientar, canalizar la necesidad y gestionar coordinación y seguimiento con la institución competente."
+            },
+            {
+              "id": "C",
+              "texto": "Sustituir a la institución competente en la evaluación técnica y resolución."
+            },
+            {
+              "id": "D",
+              "texto": "Trasladar el expediente a Administración de Regímenes Especiales para que autorice el permiso."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P04",
+          "numero": 4,
+          "dificultad": "intermedia",
+          "pregunta": "Una empresa solicita acogerse a un régimen especial. ¿Qué afirmación distingue correctamente el incentivo de la autorización?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "La existencia de una ley de incentivos hace beneficiaria automáticamente a cualquier empresa del sector."
+            },
+            {
+              "id": "B",
+              "texto": "La solicitud presentada equivale a una autorización provisional para utilizar todos los beneficios."
+            },
+            {
+              "id": "C",
+              "texto": "El beneficio requiere cumplir los requisitos, obtener el acto de autorización aplicable y observar las obligaciones del régimen."
+            },
+            {
+              "id": "D",
+              "texto": "La autorización sustituye los permisos sectoriales, ambientales y municipales."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P05",
+          "numero": 5,
+          "dificultad": "intermedia",
+          "pregunta": "¿Cuál combinación refleja con mayor precisión las funciones generales de Administración de Regímenes Especiales?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Promoción comercial, selección de proveedores y aprobación de permisos ambientales."
+            },
+            {
+              "id": "B",
+              "texto": "Gestión de autorización, administración del régimen y monitoreo del cumplimiento normativo."
+            },
+            {
+              "id": "C",
+              "texto": "Registro mercantil, inscripción patronal y emisión de documentos tributarios."
+            },
+            {
+              "id": "D",
+              "texto": "Fiscalización aduanera, liquidación de impuestos y cobro de tributos."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P06",
+          "numero": 6,
+          "dificultad": "dificil",
+          "pregunta": "¿Qué resultado se asigna específicamente al Departamento de Monitoreo y Desarrollo?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Coordinar la precalificación y autorización de desarrollistas y aprobar reglamentos internos de operación."
+            },
+            {
+              "id": "B",
+              "texto": "Dar seguimiento a empresas en el cumplimiento normativo, generar estadísticas e informes para la toma de decisiones."
+            },
+            {
+              "id": "C",
+              "texto": "Analizar y autorizar listados de incisos arancelarios relacionados con los beneficios."
+            },
+            {
+              "id": "D",
+              "texto": "Coordinar el análisis inicial de solicitudes para convertir solicitantes en beneficiarios."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P07",
+          "numero": 7,
+          "dificultad": "dificil",
+          "pregunta": "Un desarrollista solicita precalificación, autorización, apertura e inicio de operaciones de una zona franca, además de una ampliación posterior. ¿qué departamento atiende principalmente esa materia?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Departamento de Incentivos Fiscales."
+            },
+            {
+              "id": "B",
+              "texto": "Departamento de Desarrollo y Monitoreo."
+            },
+            {
+              "id": "C",
+              "texto": "Departamento de Monitoreo y departamento de incisos fiscales"
+            },
+            {
+              "id": "D",
+              "texto": "Departamento de Incisos Arancelarios."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P08",
+          "numero": 8,
+          "dificultad": "dificil",
+          "pregunta": "¿Cuál afirmación diferencia correctamente la función de Incentivos Fiscales de la de Desarrollo y Monitoreo?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Incentivos Fiscales analiza y gestiona solicitudes de acogimiento; Monitoreo da seguimiento al cumplimiento de beneficiarios."
+            },
+            {
+              "id": "B",
+              "texto": "Incentivos Fiscales verifica informes periódicos de beneficiarios; Monitoreo autoriza nuevos proyectos y acuerdos."
+            },
+            {
+              "id": "C",
+              "texto": "Incentivos Fiscales autoriza incisos arancelarios; Monitoreo aprueba proyectos de infraestructura."
+            },
+            {
+              "id": "D",
+              "texto": "Ambos departamentos realizan la misma evaluación y se diferencian únicamente por el régimen aplicable."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P09",
+          "numero": 9,
+          "dificultad": "dificil",
+          "pregunta": "¿Cuántos usuarios de zonas francas tenemos incentivados a la fecha?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "222."
+            },
+            {
+              "id": "B",
+              "texto": "232."
+            },
+            {
+              "id": "C",
+              "texto": "223."
+            },
+            {
+              "id": "D",
+              "texto": "233."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R1-P10",
+          "numero": 10,
+          "dificultad": "dificil",
+          "pregunta": "¿Con cuántos beneficiarios de la Ley para el Fomento de la Expansión de las Inversiones contamos a la fecha?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "19."
+            },
+            {
+              "id": "B",
+              "texto": "14."
+            },
+            {
+              "id": "C",
+              "texto": "4."
+            },
+            {
+              "id": "D",
+              "texto": "9."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        }
+      ]
+    },
+    {
+      "ronda": 2,
+      "concursante": 2,
+      "preguntas": [
+        {
+          "id": "R2-P01",
+          "numero": 1,
+          "dificultad": "facil",
+          "pregunta": "¿Cuál de estas leyes forma parte de los regímenes especiales que administra la Dirección de Inversiones?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Ley de Servicios Internacionales."
+            },
+            {
+              "id": "B",
+              "texto": "Ley de Protección al Consumidor."
+            },
+            {
+              "id": "C",
+              "texto": "Ley de Transporte Terrestre."
+            },
+            {
+              "id": "D",
+              "texto": "Ley General de Educación."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P02",
+          "numero": 2,
+          "dificultad": "facil",
+          "pregunta": "¿Qué etapa de la vida de una inversión cubre Facilitación de Inversiones?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Únicamente la etapa previa a la constitución de la sociedad."
+            },
+            {
+              "id": "B",
+              "texto": "Establecimiento, operación y expansión."
+            },
+            {
+              "id": "C",
+              "texto": "Solo la etapa de exportación una vez que inicia operaciones."
+            },
+            {
+              "id": "D",
+              "texto": "Exclusivamente la etapa de liquidación o cierre."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P03",
+          "numero": 3,
+          "dificultad": "intermedia",
+          "pregunta": "Una sociedad extranjera desea establecer una sucursal en El Salvador y fijar domicilio de una sociedad mercantil extranjera. ¿Qué área corresponde como primer referente funcional?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Administración de Regímenes Especiales."
+            },
+            {
+              "id": "B",
+              "texto": "Facilitación de Inversiones."
+            },
+            {
+              "id": "C",
+              "texto": "Clima de Negocios."
+            },
+            {
+              "id": "D",
+              "texto": "Departamento de Monitoreo."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P04",
+          "numero": 4,
+          "dificultad": "intermedia",
+          "pregunta": "¿Qué describe mejor el papel de Clima de Negocios en el registro de inversión?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Registrar el capital nacional y extranjero y acompañar los procedimientos de formalización que correspondan."
+            },
+            {
+              "id": "B",
+              "texto": "Autorizar incentivos fiscales y verificar la aplicación de exenciones aduaneras."
+            },
+            {
+              "id": "C",
+              "texto": "Emitir permisos de operación en nombre de todas las instituciones públicas."
+            },
+            {
+              "id": "D",
+              "texto": "Fiscalizar la inversión declarada y determinar la renta imponible del inversionista."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P05",
+          "numero": 5,
+          "dificultad": "intermedia",
+          "pregunta": "¿Cuál de estas actividades es incentivada por medio de la Ley Tech como actividad de servicios tecnológicos?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Programación, gestión, mantenimiento, consultoría y análisis de sistemas informáticos o software."
+            },
+            {
+              "id": "B",
+              "texto": "Comercialización minorista de equipos informáticos sin actividad tecnológica adicional."
+            },
+            {
+              "id": "C",
+              "texto": "Intermediación financiera y captación de depósitos del público."
+            },
+            {
+              "id": "D",
+              "texto": "Transporte internacional de pasajeros y servicios turísticos."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P06",
+          "numero": 6,
+          "dificultad": "dificil",
+          "pregunta": "¿Qué conjunto de etapas se vincula al Departamento de Desarrollo de Infraestructura de Zonas Francas y Parques de Servicios?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Solicitud de beneficios, inscripción en registro nacional y notificación a DGII/DGA."
+            },
+            {
+              "id": "B",
+              "texto": "Precalificación, autorización, apertura e inicio de operaciones, ampliaciones y disminuciones."
+            },
+            {
+              "id": "C",
+              "texto": "Revisión de informes cuatrimestrales, inspecciones y procedimientos sancionatorios."
+            },
+            {
+              "id": "D",
+              "texto": "Registro de capital extranjero, sucursales y contratos de estabilidad jurídica."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P07",
+          "numero": 7,
+          "dificultad": "dificil",
+          "pregunta": "¿Aproximadamente cuantos empleos generan los usuarios de zonas francas beneficiados?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Más de 59,711."
+            },
+            {
+              "id": "B",
+              "texto": "Menos de 54,800."
+            },
+            {
+              "id": "C",
+              "texto": "Más de 99,712."
+            },
+            {
+              "id": "D",
+              "texto": "Menos de 49,823."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P08",
+          "numero": 8,
+          "dificultad": "dificil",
+          "pregunta": "¿Cuántos beneficiarios de la Ley de Fomento a la Innovación y Manufactura de Tecnologías contamos a la fecha?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "122."
+            },
+            {
+              "id": "B",
+              "texto": "152."
+            },
+            {
+              "id": "C",
+              "texto": "162."
+            },
+            {
+              "id": "D",
+              "texto": "172."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P09",
+          "numero": 9,
+          "dificultad": "dificil",
+          "pregunta": "¿Cuántos beneficiarios de la Ley de Servicios Internacionales hay a la fecha?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "122."
+            },
+            {
+              "id": "B",
+              "texto": "111."
+            },
+            {
+              "id": "C",
+              "texto": "142."
+            },
+            {
+              "id": "D",
+              "texto": "112."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R2-P10",
+          "numero": 10,
+          "dificultad": "dificil",
+          "pregunta": "¿Qué distinción debe mantenerse entre el seguimiento de la DI y la fiscalización de otras instituciones respecto de un beneficiario de régimen especial?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "La DI asume las funciones de DGII y DGA cuando la empresa tiene Acuerdo de Calificación."
+            },
+            {
+              "id": "B",
+              "texto": "La DI administra y monitorea el régimen dentro de sus atribuciones; DGII y DGA conservan sus competencias tributarias y aduaneras."
+            },
+            {
+              "id": "C",
+              "texto": "La DGII administra el Acuerdo y la DI únicamente publica los datos del beneficiario."
+            },
+            {
+              "id": "D",
+              "texto": "La DGA determina el cumplimiento de todas las obligaciones legales, incluidas las laborales y mercantiles."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        }
+      ]
+    },
+    {
+      "ronda": 3,
+      "concursante": 3,
+      "preguntas": [
+        {
+          "id": "R3-P01",
+          "numero": 1,
+          "dificultad": "facil",
+          "pregunta": "¿Qué función institucional se relaciona directamente con la administración de regímenes especiales?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Gestión de autorización, administración y monitoreo de cumplimiento normativo."
+            },
+            {
+              "id": "B",
+              "texto": "Emisión de licencias municipales y permisos ambientales."
+            },
+            {
+              "id": "C",
+              "texto": "Registro de sociedades mercantiles y nombramientos."
+            },
+            {
+              "id": "D",
+              "texto": "Recaudación y devolución de tributos nacionales."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P02",
+          "numero": 2,
+          "dificultad": "facil",
+          "pregunta": "¿Cuál es una de las leyes que se encuentra disponible en el sitio oficial como marco de inversión?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Ley para el Fomento de la Expansión de las Inversiones."
+            },
+            {
+              "id": "B",
+              "texto": "Ley de Ordenamiento Territorial Aduanero."
+            },
+            {
+              "id": "C",
+              "texto": "Ley de Incentivos al Transporte Urbano."
+            },
+            {
+              "id": "D",
+              "texto": "Ley de Desarrollo de Puertos Privados."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P03",
+          "numero": 3,
+          "dificultad": "intermedia",
+          "pregunta": "Una empresa ya beneficiaria solicita orientación porque desea ampliar sus operaciones y necesita coordinar reuniones con otras entidades. ¿Qué área tiene la función general de acompañarla en esa expansión?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Clima de Negocios, porque administra todas las autorizaciones sectoriales."
+            },
+            {
+              "id": "B",
+              "texto": "Facilitación de Inversiones, por su acompañamiento durante la operación y expansión."
+            },
+            {
+              "id": "C",
+              "texto": "Incisos Arancelarios, porque toda expansión implica modificar partidas."
+            },
+            {
+              "id": "D",
+              "texto": "Monitoreo, porque toda ampliación es una inspección de cumplimiento."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P04",
+          "numero": 4,
+          "dificultad": "intermedia",
+          "pregunta": "¿Cuál es el propósito más preciso de mantener registros y generar estadísticas sobre inversión?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Sustituir la evaluación individual de cada solicitud por promedios sectoriales."
+            },
+            {
+              "id": "B",
+              "texto": "Contar con información para seguimiento institucional, análisis y toma de decisiones."
+            },
+            {
+              "id": "C",
+              "texto": "Determinar automáticamente la elegibilidad de cualquier empresa que se registre."
+            },
+            {
+              "id": "D",
+              "texto": "Transferir a la DI la competencia estadística de todas las instituciones públicas."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P05",
+          "numero": 5,
+          "dificultad": "intermedia",
+          "pregunta": "¿Qué tipo de actividades tecnológicas son beneficiadas por la Ley Tech, además del desarrollo de software?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Computación en la nube, inteligencia artificial, análisis de datos y ciberseguridad, según el acuerdo."
+            },
+            {
+              "id": "B",
+              "texto": "Únicamente venta minorista de computadoras y reparación doméstica."
+            },
+            {
+              "id": "C",
+              "texto": "Exclusivamente producción agrícola con sensores y comercialización de alimentos."
+            },
+            {
+              "id": "D",
+              "texto": "Solo telecomunicaciones tradicionales y distribución de energía."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P06",
+          "numero": 6,
+          "dificultad": "dificil",
+          "pregunta": "Una compañía extranjera desea instalarse, evaluar un régimen especial y registrar su inversión. ¿Qué distribución de funciones refleja correctamente el recorrido institucional?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Facilitación coordina necesidades del proyecto; Regímenes Especiales analiza la posible calificación y administra el régimen; Clima de Negocios orienta sobre formalización y registro."
+            },
+            {
+              "id": "B",
+              "texto": "Clima de Negocios autoriza el régimen; Facilitación registra el capital; Regímenes Especiales emite todos los permisos sectoriales."
+            },
+            {
+              "id": "C",
+              "texto": "Regímenes Especiales formaliza la sucursal; Clima de Negocios monitorea obligaciones; Facilitación determina incisos arancelarios."
+            },
+            {
+              "id": "D",
+              "texto": "Facilitación autoriza incentivos; Regímenes Especiales registra sociedades; Clima de Negocios fiscaliza las operaciones."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P07",
+          "numero": 7,
+          "dificultad": "dificil",
+          "pregunta": "¿Qué combinación de responsabilidades corresponde al Departamento de Incentivos Fiscales?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Coordinar análisis y gestión de solicitudes bajo ZF, Servicios Internacionales y Reintegro; asesorar sobre regímenes y revisar las actuaciones técnicas que se elevan a la Dirección."
+            },
+            {
+              "id": "B",
+              "texto": "Autorizar reglamentos internos de zonas francas, informes semestrales y ampliaciones de parques."
+            },
+            {
+              "id": "C",
+              "texto": "Realizar seguimiento de informes cuatrimestrales, estadísticas y actuaciones ante incumplimientos."
+            },
+            {
+              "id": "D",
+              "texto": "Analizar exclusivamente los incisos arancelarios no necesarios para la actividad incentivada."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P08",
+          "numero": 8,
+          "dificultad": "dificil",
+          "pregunta": "Una empresa de la LFIMT importa maquinaria y solicita aplicar la exención. ¿Cuál es la distinción correcta de competencias descrita en la documentación de evaluación?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "La DI decide por sí sola la clasificación aduanera y autoriza el levante de mercancías."
+            },
+            {
+              "id": "B",
+              "texto": "La DGA aplica la exención aduanera y verifica bienes dentro de su competencia; la DI administra el régimen y debe coordinar la información pertinente."
+            },
+            {
+              "id": "C",
+              "texto": "La DGII determina si cada máquina es indispensable y la DI ejecuta la liquidación aduanera."
+            },
+            {
+              "id": "D",
+              "texto": "La empresa decide unilateralmente qué bienes están exentos si aparecen en su plan de inversión."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P09",
+          "numero": 9,
+          "dificultad": "dificil",
+          "pregunta": "¿Una empresa que se dedica a la fabricación de camisetas deportivas puede importar como materia prima los siguientes bienes?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Telas, hilos, etiquetas, tintas, cierres, maquinaria industrial y cualquier otro bien que utilice durante sus operaciones, independientemente de su destino."
+            },
+            {
+              "id": "B",
+              "texto": "Telas, hilos, tintas, etiquetas y otros insumos que se incorporen al producto o sean necesarios para su fabricación, conforme a la actividad autorizada y las disposiciones aplicables."
+            },
+            {
+              "id": "C",
+              "texto": "Únicamente telas e hilos, debido a que los demás materiales se consideran accesorios y no materias primas para efectos del régimen."
+            },
+            {
+              "id": "D",
+              "texto": "Cualquier bien relacionado con la industria textil, incluyendo productos terminados destinados a la comercialización, siempre que la empresa se dedique a fabricar camiseta."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "id": "R3-P10",
+          "numero": 10,
+          "dificultad": "dificil",
+          "pregunta": "¿Una empresa beneficiaria de Zona Franca dedicada a la confección de prendas de vestir puede importar telas, hilos y otros insumos para fabricar productos destinados a la exportación?",
+          "opciones": [
+            {
+              "id": "A",
+              "texto": "Sí, siempre que los bienes estén relacionados con su actividad autorizada y se utilicen conforme a las condiciones del régimen especial."
+            },
+            {
+              "id": "B",
+              "texto": "Sí, siempre que los bienes sean de origen extranjero, independientemente de que se utilicen o no en la actividad autorizada."
+            },
+            {
+              "id": "C",
+              "texto": "No, únicamente puede importar productos que se incorporen directamente al producto terminado, excluyendo insumos auxiliares y materiales de empaque."
+            },
+            {
+              "id": "D",
+              "texto": "Sí, puede importar cualquier mercancía de la industria textil, incluso productos terminados para su comercialización, siempre que también realice actividades de confección."
+            }
+          ],
+          "respuestaCorrecta": "A"
+        }
+      ]
+    }
+  ]
+}
