@@ -1,5 +1,30 @@
-# Vue 3 + TypeScript + Vite
+# ¿Quién quiere ser experto en inversiones?
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Juego de preguntas para el evento de la Dirección de Inversiones | MINEC. Hecho con Vue 3, TypeScript y Vite.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Uso
+
+```bash
+npm install
+npm run dev      # desarrollo en http://localhost:5173
+npm run build    # genera dist/ para el evento
+npm run preview  # sirve dist/ localmente
+```
+
+Para el evento, abrir en pantalla completa (F11).
+
+## Documentación
+
+- [Reglas del juego](docs/reglas-del-juego.md)
+- [Pantallas, sonidos y flujo](docs/especificacion-pantallas.md)
+- [Preguntas y respuestas](docs/preguntas.json): fuente única; el juego las valida al iniciar.
+
+## Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `src/App.vue` | Cambio entre pantallas y participantes ya jugados |
+| `src/components/` | Pantallas de inicio, cuenta regresiva, sesión de preguntas y cierre |
+| `src/game/preguntas.ts` | Carga y validación de `docs/preguntas.json` |
+| `src/game/audio.ts` | Reproducción y corte de sonidos |
+| `public/resources/` | Imágenes y sonidos |
