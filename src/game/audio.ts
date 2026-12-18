@@ -1,6 +1,7 @@
 import { recurso } from './recursos'
 
 const ARCHIVOS = {
+  introduccion: 'introduction.mp3',
   beep: 'beep-for-comodin.mp3',
   inicioPregunta: 'question-start.mp3',
   progresoPregunta: 'question-progress.mp3',
@@ -35,6 +36,32 @@ function elemento(sonido: Sonido): HTMLAudioElement {
 
 export function precargarSonidos() {
   ;(Object.keys(ARCHIVOS) as Sonido[]).forEach(elemento)
+}
+
+/**
+ * Llamar dentro de un clic. Algunos navegadores (Safari en iPhone) solo dejan sonar
+ * un audio si antes se reprodujo durante un gesto del usuario; aquí se "despierta"
+ * cada uno en silencio para que después suenen solos (p. ej. tras la cuenta regresiva).
+ */
+export function desbloquearAudio(excepto: Sonido[] = []) {
+  ;(Object.keys(ARCHIVOS) as Sonido[])
+    .filter((s) => !excepto.includes(s))
+    .forEach((s) => {
+      const el = elemento(s)
+      if (!el.paused) return
+      el.muted = true
+      el.play()
+        .then(() => {
+          // Si mientras tanto alguien empezó a reproducirlo de verdad, no se toca.
+          if ([...activas].some((r) => r.sonido === s)) return
+          el.pause()
+          el.currentTime = 0
+        })
+        .catch(() => {})
+        .finally(() => {
+          el.muted = false
+        })
+    })
 }
 
 /**

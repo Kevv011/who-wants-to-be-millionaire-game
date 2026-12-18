@@ -6,3 +6,7 @@ export const IMAGENES = {
   logoJuego: recurso('images/millonaire-logo.webp'),
   logoMinec: recurso('images/minec-logo.png'),
 }
+
+export const VIDEOS = {
+  hero: recurso('videos/hero.mp4'),
+}

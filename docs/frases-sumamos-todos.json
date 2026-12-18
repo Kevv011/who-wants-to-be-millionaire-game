@@ -1,0 +1,624 @@
+{
+  "titulo": "Sumamos todos — frases y palabras",
+  "fuente": "GUION – SUMAMOS TODOS (Dirección de Inversiones | Ministerio de Economía)",
+  "version": "2026-12-17",
+  "uso": "'peso' indica cuántas veces aparece cada elemento por ciclo de animación. 'secuencia' ya trae los elementos repetidos según su peso y mezclados, sin repetir el mismo dos veces seguidas.",
+  "escalaPeso": {
+    "10": "destacada (máxima frecuencia)",
+    "4-5": "alta",
+    "2-3": "media",
+    "1": "baja"
+  },
+  "elementos": [
+    {
+      "id": 1,
+      "texto": "Dirección de Inversiones",
+      "tipo": "frase",
+      "categoria": "destacada",
+      "peso": 10,
+      "destacada": true
+    },
+    {
+      "id": 2,
+      "texto": "Facilitación de Inversiones",
+      "tipo": "frase",
+      "categoria": "destacada",
+      "peso": 10,
+      "destacada": true
+    },
+    {
+      "id": 3,
+      "texto": "Clima de Negocios",
+      "tipo": "frase",
+      "categoria": "destacada",
+      "peso": 10,
+      "destacada": true
+    },
+    {
+      "id": 4,
+      "texto": "¡Sumamos todos!",
+      "tipo": "frase",
+      "categoria": "lema",
+      "peso": 5,
+      "destacada": false
+    },
+    {
+      "id": 5,
+      "texto": "Administración de Regímenes Especiales",
+      "tipo": "frase",
+      "categoria": "areas",
+      "peso": 4,
+      "destacada": false
+    },
+    {
+      "id": 6,
+      "texto": "Ministerio de Economía",
+      "tipo": "frase",
+      "categoria": "institucion",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 7,
+      "texto": "MINEC",
+      "tipo": "palabra",
+      "categoria": "institucion",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 8,
+      "texto": "Invertir en El Salvador",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 9,
+      "texto": "Un destino atractivo para invertir",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 10,
+      "texto": "Trabajar como un solo equipo",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 11,
+      "texto": "Lo construimos entre todos",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 12,
+      "texto": "Una ruta clara para el inversionista",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 13,
+      "texto": "Articular, orientar, dar seguimiento",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 14,
+      "texto": "Establecimiento, operación y expansión",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 15,
+      "texto": "Convertir el interés en un proyecto",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 16,
+      "texto": "Una institución articulada",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 17,
+      "texto": "Respuestas oportunas",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 18,
+      "texto": "Soluciones integrales",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 19,
+      "texto": "Oportunidades para El Salvador",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 20,
+      "texto": "Manos salvadoreñas",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 21,
+      "texto": "Economía digital",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 22,
+      "texto": "Cadena de valor",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 23,
+      "texto": "Generar empleo",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 24,
+      "texto": "Desarrollo económico",
+      "tipo": "frase",
+      "categoria": "mensajes",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 25,
+      "texto": "Zonas francas",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 26,
+      "texto": "Parques de servicios",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 27,
+      "texto": "Ley Tech",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 28,
+      "texto": "Incentivos fiscales",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 29,
+      "texto": "Regímenes especiales",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 30,
+      "texto": "Ley de Servicios Internacionales",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 31,
+      "texto": "Ley para el Fomento de la Expansión de las Inversiones",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 32,
+      "texto": "Ley de Fomento a la Innovación y Manufactura de Tecnologías",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 33,
+      "texto": "Acuerdo de Calificación",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 34,
+      "texto": "Registro de capital extranjero",
+      "tipo": "frase",
+      "categoria": "instrumentos",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 35,
+      "texto": "Desarrollo y Monitoreo",
+      "tipo": "frase",
+      "categoria": "jefaturas",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 36,
+      "texto": "Incisos Arancelarios",
+      "tipo": "frase",
+      "categoria": "jefaturas",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 37,
+      "texto": "223 usuarios de zonas francas",
+      "tipo": "frase",
+      "categoria": "cifras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 38,
+      "texto": "152 beneficiarios de Innovación y Manufactura de Tecnologías",
+      "tipo": "frase",
+      "categoria": "cifras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 39,
+      "texto": "112 beneficiarios de Servicios Internacionales",
+      "tipo": "frase",
+      "categoria": "cifras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 40,
+      "texto": "9 empresas en la Ley de Expansión de las Inversiones",
+      "tipo": "frase",
+      "categoria": "cifras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 41,
+      "texto": "Más de 59,711 empleos directos",
+      "tipo": "frase",
+      "categoria": "cifras",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 42,
+      "texto": "Inversión",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 3,
+      "destacada": false
+    },
+    {
+      "id": 43,
+      "texto": "Inversionistas",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 44,
+      "texto": "Acompañamiento",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 45,
+      "texto": "Coordinación",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 46,
+      "texto": "Expansión",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 47,
+      "texto": "Empleo",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 48,
+      "texto": "Oportunidades",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 2,
+      "destacada": false
+    },
+    {
+      "id": 49,
+      "texto": "Crecimiento",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 50,
+      "texto": "Formalización",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 51,
+      "texto": "Exportación",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 52,
+      "texto": "Tecnología",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 53,
+      "texto": "Innovación",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 54,
+      "texto": "Manufactura",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 55,
+      "texto": "Proveedores",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 56,
+      "texto": "Incentivos",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 57,
+      "texto": "Seguimiento",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    },
+    {
+      "id": 58,
+      "texto": "Orientación",
+      "tipo": "palabra",
+      "categoria": "palabras",
+      "peso": 1,
+      "destacada": false
+    }
+  ],
+  "secuencia": [
+    "Convertir el interés en un proyecto",
+    "Clima de Negocios",
+    "Facilitación de Inversiones",
+    "Oportunidades",
+    "¡Sumamos todos!",
+    "Una institución articulada",
+    "Más de 59,711 empleos directos",
+    "¡Sumamos todos!",
+    "Facilitación de Inversiones",
+    "Lo construimos entre todos",
+    "223 usuarios de zonas francas",
+    "Lo construimos entre todos",
+    "Economía digital",
+    "Desarrollo económico",
+    "Lo construimos entre todos",
+    "Facilitación de Inversiones",
+    "Trabajar como un solo equipo",
+    "Ministerio de Economía",
+    "Trabajar como un solo equipo",
+    "Clima de Negocios",
+    "Respuestas oportunas",
+    "Ministerio de Economía",
+    "Dirección de Inversiones",
+    "Clima de Negocios",
+    "Convertir el interés en un proyecto",
+    "Formalización",
+    "Respuestas oportunas",
+    "Dirección de Inversiones",
+    "Regímenes especiales",
+    "Facilitación de Inversiones",
+    "Clima de Negocios",
+    "Un destino atractivo para invertir",
+    "Clima de Negocios",
+    "Seguimiento",
+    "Trabajar como un solo equipo",
+    "Ministerio de Economía",
+    "Inversión",
+    "Dirección de Inversiones",
+    "152 beneficiarios de Innovación y Manufactura de Tecnologías",
+    "Incisos Arancelarios",
+    "Articular, orientar, dar seguimiento",
+    "Ley de Fomento a la Innovación y Manufactura de Tecnologías",
+    "Administración de Regímenes Especiales",
+    "Clima de Negocios",
+    "Ley para el Fomento de la Expansión de las Inversiones",
+    "Dirección de Inversiones",
+    "Un destino atractivo para invertir",
+    "152 beneficiarios de Innovación y Manufactura de Tecnologías",
+    "Expansión",
+    "Dirección de Inversiones",
+    "Inversionistas",
+    "MINEC",
+    "Inversión",
+    "Desarrollo económico",
+    "Soluciones integrales",
+    "Inversionistas",
+    "Expansión",
+    "Invertir en El Salvador",
+    "Una ruta clara para el inversionista",
+    "Clima de Negocios",
+    "Facilitación de Inversiones",
+    "Innovación",
+    "Oportunidades para El Salvador",
+    "Facilitación de Inversiones",
+    "¡Sumamos todos!",
+    "Ley Tech",
+    "Orientación",
+    "Empleo",
+    "Más de 59,711 empleos directos",
+    "Ley de Servicios Internacionales",
+    "Articular, orientar, dar seguimiento",
+    "Administración de Regímenes Especiales",
+    "Empleo",
+    "Dirección de Inversiones",
+    "Inversión",
+    "Economía digital",
+    "112 beneficiarios de Servicios Internacionales",
+    "Registro de capital extranjero",
+    "Dirección de Inversiones",
+    "Parques de servicios",
+    "MINEC",
+    "Una ruta clara para el inversionista",
+    "Manos salvadoreñas",
+    "Tecnología",
+    "Clima de Negocios",
+    "Ley Tech",
+    "Dirección de Inversiones",
+    "Generar empleo",
+    "Soluciones integrales",
+    "Facilitación de Inversiones",
+    "Dirección de Inversiones",
+    "Invertir en El Salvador",
+    "Regímenes especiales",
+    "Exportación",
+    "Establecimiento, operación y expansión",
+    "Incentivos fiscales",
+    "Zonas francas",
+    "Coordinación",
+    "¡Sumamos todos!",
+    "Dirección de Inversiones",
+    "Incentivos",
+    "Generar empleo",
+    "Manufactura",
+    "Administración de Regímenes Especiales",
+    "Acompañamiento",
+    "MINEC",
+    "Oportunidades",
+    "Desarrollo y Monitoreo",
+    "Incentivos fiscales",
+    "Clima de Negocios",
+    "Facilitación de Inversiones",
+    "Oportunidades para El Salvador",
+    "Facilitación de Inversiones",
+    "Más de 59,711 empleos directos",
+    "Cadena de valor",
+    "Manos salvadoreñas",
+    "Zonas francas",
+    "Acompañamiento",
+    "Facilitación de Inversiones",
+    "Un destino atractivo para invertir",
+    "Coordinación",
+    "Invertir en El Salvador",
+    "Establecimiento, operación y expansión",
+    "9 empresas en la Ley de Expansión de las Inversiones",
+    "Acuerdo de Calificación",
+    "Proveedores",
+    "¡Sumamos todos!",
+    "Administración de Regímenes Especiales",
+    "223 usuarios de zonas francas",
+    "Clima de Negocios",
+    "9 empresas en la Ley de Expansión de las Inversiones",
+    "112 beneficiarios de Servicios Internacionales",
+    "Una institución articulada",
+    "Crecimiento",
+    "Cadena de valor"
+  ],
+  "resumen": {
+    "elementos": 58,
+    "apariciones_por_ciclo": 135,
+    "destacadas": {
+      "Dirección de Inversiones": "10 de 135 (7%)",
+      "Facilitación de Inversiones": "10 de 135 (7%)",
+      "Clima de Negocios": "10 de 135 (7%)"
+    }
+  }
+}

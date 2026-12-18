@@ -1,22 +1,51 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 import LogoJuego from './LogoJuego.vue'
 import { IMAGENES } from '../game/recursos'
-import { reproducir } from '../game/audio'
+import { detenerTodo, reproducir } from '../game/audio'
 import { TOTAL_RONDAS } from '../game/preguntas'
 
-const props = defineProps<{ jugados: number[]; errores: string[] }>()
+/**
+ * conIntro: se llega desde la Introducción. Suena introduction.mp3 con el logo completo
+ * y a los 15 s aparecen los participantes mientras el logo se atenúa.
+ * Sin intro (al volver del Cierre) la pantalla ya está en su estado final.
+ */
+const props = defineProps<{ jugados: number[]; errores: string[]; conIntro: boolean }>()
 const emit = defineEmits<{ elegir: [participante: number] }>()
 
+const INICIO_APARICION_MS = 15000
+const RETRASO_ENTRE_PARTICIPANTES_S = 1.5 // 3 participantes de 2 s cada uno: 5 s en total
+
+type Etapa = 'intro' | 'apareciendo' | 'lista'
+
 const participantes = Array.from({ length: TOTAL_RONDAS }, (_, i) => i + 1)
+const etapa = ref<Etapa>(props.conIntro ? 'intro' : 'lista')
+// Un participante se puede elegir cuando terminó su animación de entrada.
+const visibles = ref<number[]>(props.conIntro ? [] : [...participantes])
 const eligiendo = ref<number | null>(null)
+let temporizador: number | undefined
+
+function aparecio(n: number) {
+  if (etapa.value !== 'apareciendo' || visibles.value.includes(n)) return
+  visibles.value.push(n)
+  if (visibles.value.length === participantes.length) etapa.value = 'lista'
+}
 
 async function elegir(n: number) {
-  if (eligiendo.value !== null || props.jugados.includes(n)) return
+  if (eligiendo.value !== null || props.jugados.includes(n) || !visibles.value.includes(n)) return
   eligiendo.value = n
+  detenerTodo() // corta la música de introducción si aún sonaba
   await reproducir('beep', { maxMs: 1200 })
   emit('elegir', n)
 }
+
+onMounted(() => {
+  if (props.conIntro) {
+    temporizador = window.setTimeout(() => (etapa.value = 'apareciendo'), INICIO_APARICION_MS)
+  }
+})
+
+onBeforeUnmount(() => clearTimeout(temporizador))
 </script>
 
 <template>
@@ -25,7 +54,7 @@ async function elegir(n: number) {
       <img :src="IMAGENES.logoMinec" alt="Ministerio de Economía" />
     </div>
 
-    <LogoJuego class="inicio__logo" />
+    <LogoJuego class="inicio__logo" :tenue="etapa !== 'intro'" />
 
     <div v-if="errores.length" class="errores" role="alert">
       <strong>No se puede iniciar el juego: hay errores en preguntas.json</strong>
@@ -34,13 +63,19 @@ async function elegir(n: number) {
       </ul>
     </div>
 
-    <div v-else class="participantes linea">
+    <div v-else class="participantes linea" :class="{ 'participantes--intro': etapa === 'intro' }">
       <button
-        v-for="n in participantes"
+        v-for="(n, i) in participantes"
         :key="n"
         class="hexa participante"
-        :class="{ 'participante--activo': eligiendo === n }"
-        :disabled="jugados.includes(n) || eligiendo !== null"
+        :class="{
+          'participante--activo': eligiendo === n,
+          'participante--oculto': etapa === 'intro',
+          'participante--entrando': etapa === 'apareciendo',
+        }"
+        :style="{ animationDelay: `${i * RETRASO_ENTRE_PARTICIPANTES_S}s` }"
+        :disabled="jugados.includes(n) || eligiendo !== null || !visibles.includes(n)"
+        @animationend="aparecio(n)"
         @click="elegir(n)"
       >
         <span class="hexa__in">Participante {{ n }}</span>
@@ -88,6 +123,39 @@ async function elegir(n: number) {
   gap: 2vw;
   width: 100%;
   padding: 0 2vw;
+  /* La línea crece desde el centro junto con la aparición de los participantes */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  transition: background-size 4.5s ease-out;
+}
+
+.participantes--intro {
+  background-size: 0% 100%;
+}
+
+.participante--oculto {
+  opacity: 0;
+}
+
+.participante--entrando {
+  animation: entrar 2s ease-out both;
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(3vh) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mientras entra, no se distingue como deshabilitado */
+.participantes .participante--entrando:disabled:not(.participante--activo) {
+  filter: none;
 }
 
 .participante {

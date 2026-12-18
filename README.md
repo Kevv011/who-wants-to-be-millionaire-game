@@ -24,7 +24,8 @@ Para el evento, abrir en pantalla completa (F11).
 | Ruta | Contenido |
 |---|---|
 | `src/App.vue` | Cambio entre pantallas y participantes ya jugados |
-| `src/components/` | Pantallas de inicio, cuenta regresiva, sesión de preguntas y cierre |
+| `src/components/` | Pantallas de introducción, inicio, cuenta regresiva, sesión de preguntas y cierre |
 | `src/game/preguntas.ts` | Carga y validación de `docs/preguntas.json` |
+| `src/game/frases.ts` | Frases de la introducción, desde `docs/frases-sumamos-todos.json` |
 | `src/game/audio.ts` | Reproducción y corte de sonidos |
-| `public/resources/` | Imágenes y sonidos |
+| `public/resources/` | Imágenes, sonidos y video |

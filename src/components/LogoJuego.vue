@@ -15,6 +15,7 @@ defineProps<{ tenue?: boolean }>()
 .logo {
   aspect-ratio: 1;
   filter: drop-shadow(0 0 1.4vmin #4fc3ff) drop-shadow(0 0 4vmin rgba(60, 140, 255, 0.55));
+  transition: opacity 5s ease, filter 5s ease;
 }
 
 .logo img {

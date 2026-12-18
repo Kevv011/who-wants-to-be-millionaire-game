@@ -1,16 +1,19 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
+import PantallaIntroduccion from './components/PantallaIntroduccion.vue'
 import PantallaInicio from './components/PantallaInicio.vue'
 import PantallaCuenta from './components/PantallaCuenta.vue'
 import SesionPreguntas from './components/SesionPreguntas.vue'
 import PantallaCierre from './components/PantallaCierre.vue'
 import { cargaPreguntas } from './game/preguntas'
-import { precargarSonidos } from './game/audio'
+import { desbloquearAudio, precargarSonidos, reproducir } from './game/audio'
 import { IMAGENES } from './game/recursos'
 
-type Pantalla = 'inicio' | 'cuenta' | 'sesion' | 'cierre'
+type Pantalla = 'introduccion' | 'inicio' | 'cuenta' | 'sesion' | 'cierre'
 
-const pantalla = ref<Pantalla>('inicio')
+const pantalla = ref<Pantalla>('introduccion')
+// Inicio solo hace la secuencia de música y aparición cuando se llega desde la Introducción.
+const inicioConIntro = ref(false)
 const participante = ref<number | null>(null)
 // Participantes que ya jugaron en esta sesión del navegador (se reinicia al recargar).
 const jugados = ref<number[]>([])
@@ -20,6 +23,14 @@ const errores = cargaPreguntas.ok ? [] : cargaPreguntas.errores
 const ronda = computed(() =>
   cargaPreguntas.ok && participante.value ? cargaPreguntas.rondas[participante.value - 1] : null,
 )
+
+// Se ejecuta dentro del clic en "Play": el audio arranca ahí mismo y queda habilitado para el resto del juego.
+function comenzar() {
+  reproducir('introduccion')
+  desbloquearAudio(['introduccion'])
+  inicioConIntro.value = true
+  pantalla.value = 'inicio'
+}
 
 function elegirParticipante(n: number) {
   participante.value = n
@@ -34,6 +45,7 @@ function terminarSesion(r: { correctas: number; gano: boolean }) {
 
 function volverAlInicio() {
   participante.value = null
+  inicioConIntro.value = false
   pantalla.value = 'inicio'
 }
 
@@ -44,10 +56,12 @@ onMounted(precargarSonidos)
   <main class="escenario" :style="{ backgroundImage: `url(${IMAGENES.fondo})` }">
     <div class="escenario__contenido">
       <Transition name="pantalla" mode="out-in">
+        <PantallaIntroduccion v-if="pantalla === 'introduccion'" @continuar="comenzar" />
         <PantallaInicio
-          v-if="pantalla === 'inicio'"
+          v-else-if="pantalla === 'inicio'"
           :jugados="jugados"
           :errores="errores"
+          :con-intro="inicioConIntro"
           @elegir="elegirParticipante"
         />
         <PantallaCuenta v-else-if="pantalla === 'cuenta'" @fin="pantalla = 'sesion'" />
