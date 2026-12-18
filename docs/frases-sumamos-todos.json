@@ -4,10 +4,10 @@
   "version": "2026-12-17",
   "uso": "'peso' indica cuántas veces aparece cada elemento por ciclo de animación. 'secuencia' ya trae los elementos repetidos según su peso y mezclados, sin repetir el mismo dos veces seguidas.",
   "escalaPeso": {
+    "1": "baja",
     "10": "destacada (máxima frecuencia)",
     "4-5": "alta",
-    "2-3": "media",
-    "1": "baja"
+    "2-3": "media"
   },
   "elementos": [
     {
@@ -238,9 +238,9 @@
       "id": 29,
       "texto": "Regímenes especiales",
       "tipo": "frase",
-      "categoria": "instrumentos",
-      "peso": 2,
-      "destacada": false
+      "categoria": "destacada",
+      "peso": 10,
+      "destacada": true
     },
     {
       "id": 30,
@@ -483,6 +483,7 @@
     "¡Sumamos todos!",
     "Una institución articulada",
     "Más de 59,711 empleos directos",
+    "Regímenes especiales",
     "¡Sumamos todos!",
     "Facilitación de Inversiones",
     "Lo construimos entre todos",
@@ -496,6 +497,7 @@
     "Ministerio de Economía",
     "Trabajar como un solo equipo",
     "Clima de Negocios",
+    "Regímenes especiales",
     "Respuestas oportunas",
     "Ministerio de Economía",
     "Dirección de Inversiones",
@@ -504,13 +506,13 @@
     "Formalización",
     "Respuestas oportunas",
     "Dirección de Inversiones",
-    "Regímenes especiales",
     "Facilitación de Inversiones",
     "Clima de Negocios",
     "Un destino atractivo para invertir",
     "Clima de Negocios",
     "Seguimiento",
     "Trabajar como un solo equipo",
+    "Regímenes especiales",
     "Ministerio de Economía",
     "Inversión",
     "Dirección de Inversiones",
@@ -524,6 +526,7 @@
     "Dirección de Inversiones",
     "Un destino atractivo para invertir",
     "152 beneficiarios de Innovación y Manufactura de Tecnologías",
+    "Regímenes especiales",
     "Expansión",
     "Dirección de Inversiones",
     "Inversionistas",
@@ -537,6 +540,7 @@
     "Una ruta clara para el inversionista",
     "Clima de Negocios",
     "Facilitación de Inversiones",
+    "Regímenes especiales",
     "Innovación",
     "Oportunidades para El Salvador",
     "Facilitación de Inversiones",
@@ -551,6 +555,7 @@
     "Empleo",
     "Dirección de Inversiones",
     "Inversión",
+    "Regímenes especiales",
     "Economía digital",
     "112 beneficiarios de Servicios Internacionales",
     "Registro de capital extranjero",
@@ -564,11 +569,11 @@
     "Ley Tech",
     "Dirección de Inversiones",
     "Generar empleo",
+    "Regímenes especiales",
     "Soluciones integrales",
     "Facilitación de Inversiones",
     "Dirección de Inversiones",
     "Invertir en El Salvador",
-    "Regímenes especiales",
     "Exportación",
     "Establecimiento, operación y expansión",
     "Incentivos fiscales",
@@ -578,6 +583,7 @@
     "Dirección de Inversiones",
     "Incentivos",
     "Generar empleo",
+    "Regímenes especiales",
     "Manufactura",
     "Administración de Regímenes Especiales",
     "Acompañamiento",
@@ -592,6 +598,7 @@
     "Más de 59,711 empleos directos",
     "Cadena de valor",
     "Manos salvadoreñas",
+    "Regímenes especiales",
     "Zonas francas",
     "Acompañamiento",
     "Facilitación de Inversiones",
@@ -605,6 +612,7 @@
     "¡Sumamos todos!",
     "Administración de Regímenes Especiales",
     "223 usuarios de zonas francas",
+    "Regímenes especiales",
     "Clima de Negocios",
     "9 empresas en la Ley de Expansión de las Inversiones",
     "112 beneficiarios de Servicios Internacionales",
@@ -614,11 +622,12 @@
   ],
   "resumen": {
     "elementos": 58,
-    "apariciones_por_ciclo": 135,
+    "apariciones_por_ciclo": 143,
     "destacadas": {
-      "Dirección de Inversiones": "10 de 135 (7%)",
-      "Facilitación de Inversiones": "10 de 135 (7%)",
-      "Clima de Negocios": "10 de 135 (7%)"
+      "Dirección de Inversiones": "10 de 143 (7%)",
+      "Facilitación de Inversiones": "10 de 143 (7%)",
+      "Clima de Negocios": "10 de 143 (7%)",
+      "Regímenes especiales": "10 de 143 (7%)"
     }
   }
 }
